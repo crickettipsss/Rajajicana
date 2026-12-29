@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>RAJA JI CANADA</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #111;
+  color: white;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -12px;
+  background: url("logo.jpg") center center / cover no-repeat;
+  filter: blur(9px) brightness(.42);
+  z-index: -1;
+}
+
+.main {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  padding: 24px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 29px;
+  margin-bottom: 7px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff55;
+  margin-bottom: 22px;
+}
+
+.label {
+  font-size: 18px;
+  margin-bottom: 9px;
+}
+
+.timer {
+  font-size: 61px;
+  font-weight: bold;
+  color: #ffda00;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.request {
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.join {
+  width: 88%;
+  max-width: 520px;
+  min-height: 100px;
+  border: 4px solid white;
+  border-radius: 65px;
+  background: #172d78;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px;
+}
+
+.join:active {
+  transform: scale(.97);
+}
+
+@media (max-height: 680px) {
+  .main { padding: 12px; }
+  h1 { font-size: 25px; margin-bottom: 5px; }
+  .subtitle { font-size: 15px; margin-bottom: 14px; }
+  .logo {
+    width: 95px;
+    height: 95px;
+    margin-bottom: 13px;
+  }
+  .label { font-size: 15px; margin-bottom: 5px; }
+  .timer { font-size: 49px; margin-bottom: 5px; }
+  .name { font-size: 20px; margin-bottom: 9px; }
+  .request { font-size: 14px; margin-bottom: 17px; }
+  .join { min-height: 76px; font-size: 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+  <h1>RAJA JI CANADA</h1>
+
+  <div class="subtitle">
+    Toss Match Session Prediction
+  </div>
+
+  <img src="logo.jpg" class="logo" alt="Logo">
+
+  <div class="label">
+    FREE JOINING ENDS IN...
+  </div>
+
+  <div class="timer" id="timer">60</div>
+
+  <div class="name">
+    RAJA JI CANADA
+  </div>
+
+  <div class="request">
+    Request access — approvals are quick ↓
+  </div>
+
+  <a class="join" href="https://t.me/+ercWpF40krVlZDll">
+    Join Now Telegram Channel ✈
+  </a>
+
+</div>
+
+<script>
+let seconds = 60;
+const timer = document.getElementById("timer");
+const telegramLink = "https://t.me/+ercWpF40krVlZDll";
+
+const countdown = setInterval(function() {
+  seconds--;
+  timer.textContent = seconds;
+
+  if (seconds <= 0) {
+    clearInterval(countdown);
+    window.location.replace(telegramLink);
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
